@@ -1,0 +1,6 @@
+{
+  "name": "Mahraa",
+  "description": "Dubai esintili, el yapımı şık abaya ve kimono koleksiyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
